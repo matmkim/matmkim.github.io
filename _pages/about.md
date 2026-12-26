@@ -7,7 +7,10 @@ permalink: /
 
 Hi! I'm Matthew Minwoo Kim, an undergraduate at Seoul National University. I'm currently a research intern at the [Vision & Learning Lab](https://vision.snu.ac.kr/), advised by Prof. Gunhee Kim.
 
-My current research interest is **omnimodal AI**: models that perceive and reason across text, images, video, and audio together.
+My research interests:
+
+- **Omnimodal interaction**: real-time, full-duplex interaction over speech and vision, grounded in the user's environment.
+- **Representation analysis**: what different modalities should share, and how to interpret learned representations.
 
 I'm always open to research opportunities and collaborations. Feel free to reach out!
 

@@ -4,7 +4,9 @@
 {% assign cv_pdf_href = cv_pdf_url %}
 {% assign cv_download_href = cv_download_url %}
 {% unless cv_pdf_url contains '://' %}
-  {% assign cv_pdf_href = cv_pdf_url | relative_url %}
+  {%- comment -%} The build time keeps browsers and the Google viewer from showing an older PDF. {%- endcomment -%}
+  {% assign cv_build = site.time | date: '%s' %}
+  {% assign cv_pdf_href = cv_pdf_url | relative_url | append: '?v=' | append: cv_build %}
 {% endunless %}
 {% unless cv_download_url contains '://' %}
   {% assign cv_download_href = cv_download_url | relative_url %}
@@ -24,7 +26,6 @@
   <div class="pdf-viewer">
     <iframe
       id="pdf-iframe"
-      src="{{ cv_pdf_href }}"
       class="pdf-object"
       frameborder="0"
       scrolling="auto"
